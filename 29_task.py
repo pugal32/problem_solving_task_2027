@@ -50,16 +50,16 @@ search(arr, 40)
 # Total Bill = ₹800 + ₹2400 + ₹750 = 3950
 # The program takes an array of usages, the program prints the sum
 # example usages = [350, 150, 100];
-# def eb(bill):
-#     total=0
-#     for i in range(0,len(bill)):
-#         if bill[i]==100:
-#             total=total+(100*8)
-#         elif bill[i] >101 and bill[i]<300:
-#             total=total+(200*12)
-#         elif bill[i] >300:
-#             total=total+(50*15)
-#     print(total)
-# bill=[350, 150, 100]
-# eb(bill)
+def eb(bill):
+    total=0
+    for i in range(0,len(bill)):
+        if bill[i]==100:
+            total=total+(100*8)
+        elif bill[i] >101 and bill[i]<300:
+            total=total+(200*12)
+        elif bill[i] >300:
+            total=total+(50*15)
+    print(total)
+bill=[350, 150, 100]
+eb(bill)
 
