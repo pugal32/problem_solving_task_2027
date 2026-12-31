@@ -5,21 +5,21 @@
 # # 	a = 3
 # # 	b = 7
 	
-# # 	Numbers between 3 and 7 are 4, 4, 4
-# # 	Answer is 4 + 4 + 4 = 12
-# # 	Output: 12 [5 marks]
-# def between(arr,a,b):
-#     result=0
-#     for i in range(0,len(arr)):
+# 	Numbers between 3 and 7 are 4, 4, 4
+# 	Answer is 4 + 4 + 4 = 12
+# 	Output: 12 [5 marks]
+def between(arr,a,b):
+    result=0
+    for i in range(0,len(arr)):
      
-#         if arr[i]>a and arr[i]<b:
-#             result=result+arr[i]
-#     print(result)
+        if arr[i]>a and arr[i]<b:
+            result=result+arr[i]
+    print(result)
 
-# arr=[4, 1, 4, 8, 2, 4, 10, 1]
-# a=3
-# b=7
-# between(arr,a,b)
+arr=[4, 1, 4, 8, 2, 4, 10, 1]
+a=3
+b=7
+between(arr,a,b)
 	
 # # Binary search: print the number of comparisons in descending order 
 def search(arr,target):
